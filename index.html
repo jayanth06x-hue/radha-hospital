@@ -1,0 +1,496 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Radha Hospitals | Bhadrachalam</title>
+<meta name="description" content="Radha Hospitals Bhadrachalam - Women's healthcare and gynaecology appointments with Dr. Alina Shanthi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--pink:#bd6e89;
+--dark:#9f4e6c;
+--light:#fff6f9;
+--ink:#33252b;
+--muted:#887981;
+--line:#f0e3e7;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:'DM Sans',sans-serif;color:var(--ink);overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit}
+.container{width:min(1160px,90%);margin:auto}
+
+/* NAVBAR */
+header{
+height:80px;position:sticky;top:0;z-index:100;
+background:rgba(255,255,255,.94);
+backdrop-filter:blur(15px);
+border-bottom:1px solid var(--line)
+}
+nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{background:#f9e7ee;color:var(--dark);padding:12px;border-radius:13px;font-size:20px}
+.logo strong{font-size:17px;letter-spacing:3px}
+.logo small{display:block;font-size:9px;color:var(--muted);letter-spacing:1.5px}
+.navlinks{display:flex;gap:30px;align-items:center;font-size:13px}
+.navlinks a:hover{color:var(--pink)}
+.navbtn{background:var(--ink);color:white!important;padding:13px 20px;border-radius:30px}
+.menu{display:none;background:none;border:0;font-size:26px}
+
+/* BUTTONS */
+.btn{
+display:inline-flex;align-items:center;justify-content:center;gap:10px;
+padding:15px 23px;border-radius:30px;font-size:12px;
+font-weight:700;border:0;cursor:pointer;transition:.3s
+}
+.primary{background:var(--dark);color:white}
+.primary:hover{background:#803c57;transform:translateY(-3px)}
+.secondary{background:#f8e9ee;color:var(--dark)}
+.secondary:hover{transform:translateY(-3px)}
+.textlink{font-size:12px;font-weight:700}
+
+/* HERO */
+.hero{
+background:linear-gradient(120deg,#fff8fa,#fff 65%,#fbeef2);
+padding:90px 0 30px;position:relative;overflow:hidden
+}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.eyebrow{font-size:10px;letter-spacing:2px;color:var(--dark);font-weight:700}
+.dot{display:inline-block;width:7px;height:7px;background:var(--pink);border-radius:50%;margin-right:9px}
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:clamp(50px,6vw,76px);
+font-weight:500;line-height:1.12;margin:25px 0
+}
+em{color:var(--pink);font-weight:500}
+.hero p{font-size:15px;color:var(--muted);line-height:1.9;max-width:440px}
+.hero-actions{display:flex;align-items:center;gap:25px;flex-wrap:wrap;margin-top:30px}
+.hero-trust{display:flex;gap:22px;margin-top:45px;font-size:11px;color:var(--muted)}
+.hero-image{position:relative;padding:0 20px 35px 0}
+.hero-image img{width:100%;height:480px;object-fit:cover;border-radius:45% 45% 20px 20px}
+.image-label{
+position:absolute;bottom:0;left:-30px;background:white;
+padding:18px 22px;border-radius:13px;
+box-shadow:0 10px 35px #0001;font-size:12px
+}
+.image-label small{display:block;color:var(--muted);margin-top:5px}
+.hero-bottom{display:flex;justify-content:space-between;margin-top:50px;color:#b29fa7;font-size:9px;letter-spacing:1.5px}
+
+/* SECTION COMMON */
+section{padding:100px 0}
+.kicker{font-size:10px;letter-spacing:2px;color:var(--dark);font-weight:700;margin-bottom:22px}
+h2{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(38px,4.5vw,55px);line-height:1.2}
+.section-text{font-size:14px;line-height:1.9;color:var(--muted);margin-top:20px}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:.5fr 2fr;gap:50px;align-items:start}
+.about-content{max-width:680px}
+.about-stamp{margin-top:40px;border:1px solid #edcbd7;border-radius:50%;width:110px;height:110px;display:grid;place-items:center;text-align:center;color:var(--pink);font-family:'Playfair Display',serif}
+
+/* SERVICES */
+.services{background:var(--light)}
+.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:45px}
+.section-heading p{max-width:310px;font-size:13px;line-height:1.8;color:var(--muted)}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.service{
+padding:25px 22px;background:white;border:1px solid var(--line);
+border-radius:17px;transition:.3s;min-height:245px
+}
+.service:hover{transform:translateY(-7px);box-shadow:0 15px 35px #0000000c}
+.service .number{font-size:11px;color:#c6a8b4}
+.service .symbol{font-size:25px;color:var(--pink);margin:30px 0 18px}
+.service h3{font-family:'Playfair Display',serif;font-size:20px;font-weight:500}
+.service p{font-size:11px;line-height:1.8;color:var(--muted);margin-top:12px}
+
+/* DOCTOR */
+.doctor-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
+.doctor-image img{width:100%;height:480px;object-fit:cover;border-radius:180px 180px 20px 20px}
+.doctor-name{font-family:'Playfair Display',serif;font-size:27px;margin-top:30px}
+.doctor-role{color:var(--dark);font-size:12px;margin-top:8px}
+.doctor-note{background:var(--light);padding:16px;border-radius:12px;font-size:11px;color:var(--dark);line-height:1.8;margin:20px 0}
+
+/* APPOINTMENT */
+.appointment{background:linear-gradient(120deg,#fff7f9,#fff)}
+.appointment-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:75px;align-items:start}
+.benefit{display:flex;gap:15px;margin-top:25px;align-items:center}
+.benefit-icon{font-size:22px;color:var(--pink)}
+.benefit strong{font-size:12px;display:block}
+.benefit small{font-size:10px;color:var(--muted);display:block;margin-top:5px}
+.form-panel{background:white;padding:35px;border:1px solid var(--line);border-radius:20px;box-shadow:0 15px 50px #00000008}
+.form-panel h3{font-family:'Playfair Display',serif;font-size:27px;font-weight:500;margin:12px 0}
+.form-panel>p{font-size:11px;color:var(--muted);margin-bottom:25px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:flex;flex-direction:column;gap:8px;font-size:11px;font-weight:700}
+input,select,textarea{
+width:100%;padding:13px;border:1px solid var(--line);
+border-radius:9px;outline:none;background:#fffdfd;font-size:12px
+}
+input:focus,select:focus,textarea:focus{border-color:var(--pink)}
+.full{grid-column:1/-1}
+textarea{resize:vertical}
+.privacy{font-size:10px;color:var(--muted);margin:20px 0}
+.form-panel button{width:100%}
+#formMessage{font-size:12px;margin-top:15px;line-height:1.6}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:.7fr 1.3fr;gap:90px}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-question{
+width:100%;background:none;border:0;text-align:left;padding:23px 0;
+font-weight:600;font-size:13px;cursor:pointer;display:flex;justify-content:space-between
+}
+.faq-answer{display:none;font-size:12px;line-height:1.8;color:var(--muted);padding-bottom:20px}
+.faq-item.active .faq-answer{display:block}
+
+/* CONTACT */
+.contact{background:var(--light)}
+.contact-box{background:white;padding:50px;border-radius:20px;display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.contact-details{display:flex;flex-direction:column;gap:25px;justify-content:center}
+.contact-details strong{display:block;font-size:12px}
+.contact-details small{display:block;font-size:11px;color:var(--muted);margin-top:6px}
+.contact-item{display:flex;gap:15px;align-items:center}
+.contact-icon{color:var(--pink);font-size:21px}
+
+/* FOOTER */
+footer{background:#30232a;color:white;padding:35px 0}
+.footer-top{display:flex;justify-content:space-between;gap:20px;align-items:center}
+footer p{font-size:11px;color:#c1b2b9}
+.footer-bottom{border-top:1px solid #4a3a42;margin-top:25px;padding-top:20px;display:flex;justify-content:space-between;gap:15px;color:#aa9ba2;font-size:9px}
+footer a{color:#f1cbd7}
+.float-book{display:none}
+
+/* ANIMATIONS */
+.reveal{animation:appear .8s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+
+@media(max-width:850px){
+.hero-grid{gap:30px}
+.service-grid{grid-template-columns:repeat(2,1fr)}
+.doctor-grid,.appointment-grid{gap:40px}
+}
+@media(max-width:650px){
+.container{width:90%}
+header{height:70px}
+.menu{display:block}
+.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:25px;flex-direction:column;align-items:stretch;box-shadow:0 15px 30px #0001}
+.navlinks.show{display:flex}
+.navbtn{text-align:center}
+.hero{padding-top:55px}
+.hero-grid,.doctor-grid,.appointment-grid,.contact-box,.faq{grid-template-columns:1fr}
+.hero h1{font-size:55px}
+.hero-image img{height:370px}
+.hero-trust{flex-wrap:wrap;margin-top:30px}
+.hero-bottom{font-size:7px;letter-spacing:.5px}
+section{padding:75px 0}
+.about-grid{grid-template-columns:1fr;gap:20px}
+.about-stamp{display:none}
+.section-heading{display:block}
+.section-heading p{margin-top:20px}
+.service-grid{gap:10px}
+.service{padding:18px 14px;min-height:250px}
+.service h3{font-size:17px}
+.doctor-image img{height:380px}
+.form-panel{padding:23px 18px}
+.form-grid{grid-template-columns:1fr}
+.full{grid-column:auto}
+.contact-box{padding:30px 22px;gap:30px}
+.footer-top,.footer-bottom{flex-direction:column;align-items:flex-start}
+.float-book{display:flex;position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:var(--dark);color:white;padding:14px 24px;border-radius:30px;font-size:12px;z-index:90;box-shadow:0 8px 25px #0002}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="container">
+<a href="#" class="logo">
+<span class="logo-icon">♡</span>
+<span><strong>RADHA</strong><small>HOSPITALS · BHADRACHALAM</small></span>
+</a>
+<div class="navlinks" id="navlinks">
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#doctor">Doctor</a>
+<a href="#contact">Contact</a>
+<a href="#appointment" class="navbtn">Book Appointment ↗</a>
+</div>
+<button class="menu" onclick="toggleMenu()">☰</button>
+</nav>
+</header>
+
+<main>
+
+<section class="hero">
+<div class="container hero-grid">
+<div class="reveal">
+<div class="eyebrow"><span class="dot"></span> WOMEN'S HEALTHCARE · BHADRACHALAM</div>
+<h1>Care that puts<br><em>women first.</em></h1>
+<p>Thoughtful, respectful healthcare for every chapter of a woman's life. Your health, comfort and wellbeing matter to us.</p>
+<div class="hero-actions">
+<a href="#appointment" class="btn primary">Request an Appointment →</a>
+<a href="#services" class="textlink">Explore our care ↗</a>
+</div>
+<div class="hero-trust">
+<span>♡ Patient-focused care</span>
+<span>✧ Compassion first</span>
+</div>
+</div>
+<div class="hero-image reveal">
+<img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1000&q=85" alt="Female healthcare professional">
+<div class="image-label"><strong>Women's health matters</strong><small>Care with dignity and understanding</small></div>
+</div>
+</div>
+<div class="container hero-bottom">
+<span>RADHA HOSPITALS</span>
+<span>CARE · COMFORT · CONFIDENCE</span>
+<span>BHADRACHALAM, TELANGANA</span>
+</div>
+</section>
+
+<section id="about">
+<div class="container about-grid">
+<div class="kicker">01 / ABOUT US</div>
+<div class="about-content">
+<h2>A more personal approach to <em>women's healthcare.</em></h2>
+<p class="section-text">At Radha Hospitals, our aim is to make every patient feel heard, respected and supported. We welcome women seeking guidance for gynaecological health, pregnancy-related care and wellbeing.</p>
+<p class="section-text">Every patient's needs are different. Care and treatment decisions should always be discussed directly with a qualified healthcare professional.</p>
+<div class="about-stamp">♡<br>Care with compassion</div>
+</div>
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="container">
+<div class="section-heading">
+<div><div class="kicker">02 / OUR SERVICES</div><h2>Care for every<br><em>stage of life.</em></h2></div>
+<p>Explore the areas of women's healthcare you can enquire about at Radha Hospitals.</p>
+</div>
+<div class="service-grid">
+<div class="service"><span class="number">01</span><div class="symbol">♡</div><h3>Pregnancy Care</h3><p>Support and clinical care throughout pregnancy, with guidance tailored to each patient's needs.</p></div>
+<div class="service"><span class="number">02</span><div class="symbol">✧</div><h3>Women's Wellness</h3><p>Consultations for general gynaecological health, preventive care and wellbeing.</p></div>
+<div class="service"><span class="number">03</span><div class="symbol">◉</div><h3>Menstrual Health</h3><p>Assessment and care for menstrual concerns and cycle-related symptoms.</p></div>
+<div class="service"><span class="number">04</span><div class="symbol">✚</div><h3>Gynaecology</h3><p>A confidential space to discuss reproductive and gynaecological health concerns.</p></div>
+</div>
+<p style="font-size:10px;color:#9b8e94;margin-top:18px">Please contact the hospital to confirm the availability of specific services.</p>
+</div>
+</section>
+
+<section id="doctor">
+<div class="container doctor-grid">
+<div class="doctor-image">
+<img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=900&q=85" alt="Doctor in a clinical setting">
+</div>
+<div>
+<div class="kicker">03 / MEET YOUR DOCTOR</div>
+<h2>Guidance with<br><em>care and clarity.</em></h2>
+<div class="doctor-name">Dr. Alina Shanthi</div>
+<div class="doctor-role">Gynaecologist · Radha Hospitals</div>
+<p class="section-text">Connect with Dr. Alina Shanthi for a consultation about your women's health concerns. The hospital can share appointment availability and verified professional details when you contact the team.</p>
+<div class="doctor-note">✧ Doctor qualifications, registration details and consultation timings can be added after verification by the hospital.</div>
+<a href="#appointment" class="btn primary">Request a Consultation →</a>
+</div>
+</div>
+</section>
+
+<section class="appointment" id="appointment">
+<div class="container appointment-grid">
+<div>
+<div class="kicker">04 / APPOINTMENTS</div>
+<h2>One small step towards <em>your wellbeing.</em></h2>
+<p class="section-text">Send an appointment request and our hospital team can get in touch with you. Your visit is not confirmed until the hospital contacts you.</p>
+<div class="benefit"><span class="benefit-icon">▦</span><span><strong>Choose a preferred date</strong><small>We'll do our best to accommodate your request.</small></span></div>
+<div class="benefit"><span class="benefit-icon">♡</span><span><strong>Need help?</strong><small>Contact the hospital for appointment availability.</small></span></div>
+<a href="#appointment" class="btn secondary" id="whatsappBtn">Chat on WhatsApp →</a>
+</div>
+
+<div class="form-panel">
+<div class="kicker">APPOINTMENT ENQUIRY</div>
+<h3>How can we help you?</h3>
+<p>Fields marked * are required.</p>
+<form id="appointmentForm">
+<div class="form-grid">
+<label>Full Name *
+<input name="name" placeholder="Your name" required maxlength="100">
+</label>
+<label>Phone Number *
+<input name="phone" placeholder="Your contact number" required type="tel" maxlength="18">
+</label>
+<label>Preferred Date
+<input name="date" type="date" id="preferredDate">
+</label>
+<label>Reason for Visit
+<select name="visit">
+<option>Gynaecology consultation</option>
+<option>Pregnancy care</option>
+<option>Menstrual health</option>
+<option>Women's wellness</option>
+<option>Other</option>
+</select>
+</label>
+<label class="full">Message (Optional)
+<textarea name="message" rows="3" maxlength="500" placeholder="A short note about your appointment request"></textarea>
+</label>
+</div>
+<p class="privacy">♡ Your details will be used to respond to your appointment enquiry.</p>
+<button type="submit" class="btn primary">Send Appointment Request →</button>
+<p id="formMessage"></p>
+</form>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container faq">
+<div>
+<div class="kicker">05 / GOOD TO KNOW</div>
+<h2>Questions,<br><em>answered.</em></h2>
+</div>
+<div>
+<div class="faq-item active">
+<button class="faq-question">How do I request an appointment? <span>＋</span></button>
+<p class="faq-answer">Complete the appointment form on this page. The hospital team can contact you to confirm availability.</p>
+</div>
+<div class="faq-item">
+<button class="faq-question">Is my appointment confirmed after submitting? <span>＋</span></button>
+<p class="faq-answer">No. Submitting the form sends an appointment request only. The hospital team must contact you to confirm your appointment.</p>
+</div>
+<div class="faq-item">
+<button class="faq-question">What information should I provide? <span>＋</span></button>
+<p class="faq-answer">Please provide your name, contact number, preferred date and a short reason for the visit. Avoid sharing sensitive medical reports through this website.</p>
+</div>
+<div class="faq-item">
+<button class="faq-question">Where is Radha Hospitals located? <span>＋</span></button>
+<p class="faq-answer">Radha Hospitals is in Bhadrachalam, Telangana. Please confirm the exact address and directions with the hospital before travelling.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container contact-box">
+<div>
+<div class="kicker">06 / GET IN TOUCH</div>
+<h2>We're here<br><em>to listen.</em></h2>
+<p class="section-text">Contact Radha Hospitals to confirm the address, consultation hours and appointment availability.</p>
+</div>
+<div class="contact-details">
+<div class="contact-item"><span class="contact-icon">⌖</span><span><strong>Location</strong><small id="hospitalAddress">Bhadrachalam, Telangana, India</small></span></div>
+<div class="contact-item"><span class="contact-icon">☎</span><span><strong>Phone</strong><small id="hospitalPhone">Hospital phone number to be added</small></span></div>
+<div class="contact-item"><span class="contact-icon">◷</span><span><strong>Consultation Hours</strong><small>Please contact the hospital for current timings.</small></span></div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-top">
+<div class="logo"><span class="logo-icon">♡</span><span><strong>RADHA</strong><small style="color:#c3aeb8">HOSPITALS · BHADRACHALAM</small></span></div>
+<p>Women's healthcare with compassion and respect.</p>
+<a href="#appointment">Request an Appointment ↗</a>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Radha Hospitals. All rights reserved.</span>
+<span>Hospital details should be verified before publication.</span>
+</div>
+</div>
+</footer>
+
+<a href="#appointment" class="float-book">▦ Book Appointment</a>
+
+<script>
+/* ===========================
+   HOSPITAL SETTINGS
+   Update these when the hospital confirms the details.
+=========================== */
+const HOSPITAL_WHATSAPP = ""; // Example: 919876543210
+const HOSPITAL_PHONE = "";    // Example: +91 98765 43210
+const HOSPITAL_ADDRESS = "Bhadrachalam, Telangana, India";
+
+/* Menu */
+function toggleMenu(){
+ document.getElementById("navlinks").classList.toggle("show");
+}
+document.querySelectorAll(".navlinks a").forEach(a=>{
+ a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("show"));
+});
+
+/* WhatsApp */
+const waButton=document.getElementById("whatsappBtn");
+if(HOSPITAL_WHATSAPP){
+ waButton.href="https://wa.me/"+HOSPITAL_WHATSAPP.replace(/\D/g,"")+"?text="+encodeURIComponent("Hello Radha Hospitals, I would like to enquire about an appointment with Dr. Alina Shanthi.");
+ waButton.target="_blank";
+ waButton.rel="noopener noreferrer";
+}else{
+ waButton.href="#appointmentForm";
+ waButton.addEventListener("click",()=>{
+ document.getElementById("formMessage").textContent="WhatsApp booking will be available once the hospital number is added. You can submit the appointment enquiry form below.";
+ });
+}
+
+/* Contact details */
+if(HOSPITAL_PHONE){
+ document.getElementById("hospitalPhone").textContent=HOSPITAL_PHONE;
+}
+document.getElementById("hospitalAddress").textContent=HOSPITAL_ADDRESS;
+
+/* Appointment date cannot be in past */
+document.getElementById("preferredDate").min=new Date().toISOString().split("T")[0];
+
+/* Appointment form */
+document.getElementById("appointmentForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const data=new FormData(this);
+ const name=data.get("name").trim();
+ const phone=data.get("phone").trim();
+ const date=data.get("date");
+ const visit=data.get("visit");
+ const message=data.get("message").trim();
+
+ if(!/^[0-9+\-\s()]{8,18}$/.test(phone)){
+  document.getElementById("formMessage").style.color="#b23c50";
+  document.getElementById("formMessage").textContent="Please enter a valid contact number.";
+  return;
+ }
+
+ const body=
+ "Hello Radha Hospitals,\n\n"+
+ "I would like to request an appointment.\n\n"+
+ "Name: "+name+"\n"+
+ "Phone: "+phone+"\n"+
+ "Preferred Date: "+(date||"Not specified")+"\n"+
+ "Visit: "+visit+"\n"+
+ "Message: "+(message||"None");
+
+ const result=document.getElementById("formMessage");
+ if(HOSPITAL_WHATSAPP){
+  result.style.color="#347448";
+  result.textContent="Opening WhatsApp with your appointment enquiry. Please press Send in WhatsApp to submit it.";
+  window.open("https://wa.me/"+HOSPITAL_WHATSAPP.replace(/\D/g,"")+"?text="+encodeURIComponent(body),"_blank","noopener,noreferrer");
+ }else{
+  result.style.color="#b23c50";
+  result.textContent="The hospital WhatsApp number has not been added yet. Your enquiry has NOT been sent. Please contact the hospital directly.";
+ }
+});
+
+/* FAQ */
+document.querySelectorAll(".faq-question").forEach(button=>{
+ button.addEventListener("click",()=>{
+  const item=button.parentElement;
+  const wasActive=item.classList.contains("active");
+  document.querySelectorAll(".faq-item").forEach(x=>x.classList.remove("active"));
+  if(!wasActive)item.classList.add("active");
+ });
+});
+</script>
+
+</body>
+</html>
